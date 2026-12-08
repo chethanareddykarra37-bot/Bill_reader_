@@ -1,0 +1,7 @@
+streamlit>=1.46
+google-genai
+pandas
+plotly
+pillow
+imagehash
+pydantic
